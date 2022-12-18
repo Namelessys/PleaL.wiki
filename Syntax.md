@@ -1,5 +1,5 @@
 # Introduction
-The main porpose of pleal is to expand the syntax of lua. Here you can see what new syntax features pleal offers.
+The main porpose of pleal is to expand the syntax of lua. Here is an overview over the syntax features introduced by pleal.
 
 # Variable embedding
 Variable embedding allowes you to embed variables into strings by using a replacement prefix. Per default the prefix is `$`, but it can be changed globally using the [pleal configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration) as well as script specific utilizing the [conf line](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#conf-line).  
@@ -29,7 +29,7 @@ Var is: some string
 
 Keep in mind that the index of a table does not count as string per default, even tough it is inside a string. Meaning that `print("$tbl[$index]")` for example would produce misbehaviour. Only if you specifically use a string to index a table you can use embedded variables. So the correct usage would be `print("$tbl['$index']")`
 
-If you want to concatenate a variable without a space inbetween them and the rest of the string you can do that using curly brackets (`{}`). (NOT IMPLEMENTED YET)
+If you want to concatenate a variable without a space inbetween them and the rest of the string you can do that using curly brackets (`{}`). (NOT IMPLEMENTED YET)  
 Example:
 ```lua
 local var = 3
