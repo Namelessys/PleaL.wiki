@@ -1,5 +1,5 @@
 # Introduction
-There are 2 ways of configuring pleal. The [global confoguration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#global-configuration) wich is applied to all coverted scripts per default. And a script specific way defined in the scripts itself utilizing the [conf line](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#script-specific-configuration). Both configuration methods are able to utilize all [avaiable settings](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#settings).
+There are 2 ways of configuring pleal. The [global configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#global-configuration) wich is applied to all coverted scripts per default. And a script specific way defined in the scripts itself utilizing the [conf line](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#script-specific-configuration). Both configuration methods are able to utilize all [avaiable settings](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#settings).
 
 # Global configuration
 To globally configure pleal you can use `pleal.setConf(conf)`, where `conf` is a table containing the settings you want to change.  
