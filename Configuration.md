@@ -1,0 +1,2 @@
+# Introduction
+There are 2 ways of configuring pleal. The [global confoguration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#global-configuration) applied to all coverted scripts per default. And a script specific way set in the scripts itself utilizing the [conf line](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#script-specific-configuration). Both configuration methods are be able to utilize all avaiable configurations listet below.
