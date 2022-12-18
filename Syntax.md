@@ -15,16 +15,16 @@ Output:
 Var is: 3
 ```
 
-You can even use nested variable embedding. For example you can embed a variable in an string used to index a table embedded into string.
+You can even use nested variable embedding. For example you can embed a variable in an string used to index a table embedded into string.  
 Example:
 ```lua
 local index = 1
-local tbl = {content_1 = 3}
+local tbl = {content_1 = "some string"}
 print("Var is: $tbl['content_$index']")
 ```
 Output:
 ```
-Var is: 3
+Var is: some string
 ```
 
 Keep in mind that the index of a table does not count as string per default, even tough it is inside a string. Meaning that `print("$tbl[$index]")` for example would produce misbehaviour. Only if you specifically use an string as table index you can use embedded variables. So the correct usage would be `print("$tbl['$index']")`
