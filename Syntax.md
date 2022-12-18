@@ -1,8 +1,8 @@
 # Introduction
-The main porpose of pleal is to expand the syntax of lua. Here is an overview over the syntax features introduced by pleal.
+The main porpose of PleaL is to expand the syntax of lua. Here is an overview over the syntax features introduced by pleal.
 
 # Shortened arithmetic operations
-In pleal you can use shortcuts for simple arithmetic operations.
+In PleaL you can use shortcuts for simple arithmetic operations.
 
 Here is a list with shortcuts to use:
 | Shortcut | Example | Description |
@@ -15,7 +15,7 @@ Here is a list with shortcuts to use:
 | /= | `var /= x`| Devides the variable by x |
 
 # Variable embedding
-Variable embedding allowes you to embed variables into strings by using a replacement prefix. Per default the prefix is `$`, but it can be changed using the [pleal configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration).  
+Variable embedding allowes you to embed variables into strings by using a replacement prefix. Per default the prefix is `$`, but it can be changed using the [PleaL configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration).  
 Embedded variables always gets converted to a string using lua intern `tostring` function.  
 
 Example:
@@ -53,4 +53,4 @@ Output:
 ```
 Var is: 3rd
 ```
-The chars used to capsule in the variable name can be changed using the [pleal configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration).
+The chars used to capsule in the variable name can be changed using the [PleaL configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration).
