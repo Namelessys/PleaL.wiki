@@ -15,7 +15,7 @@ Here is a list with shortcuts to use:
 | /= | `var /= x`| Devides the variable by x |
 
 # Variable embedding
-Variable embedding allowes you to embed variables into strings by using a replacement prefix. Per default the prefix is `$`, but it can be changed globally using the [pleal configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration) as well as script specific utilizing the [conf line](https://github.com/MisterNoNameLP/pleal/wiki/Configuration#conf-line).  
+Variable embedding allowes you to embed variables into strings by using a replacement prefix. Per default the prefix is `$`, but it can be changed globally using the [pleal configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration).  
 Embedded variables always gets converted to a string using lua intern `tostring` function.  
 
 Example:
@@ -43,7 +43,7 @@ Var is: some string
 Keep in mind that the index of a table does not count as string per default, even tough it is inside a string. Meaning that `print("$tbl[$index]")` for example would produce misbehaviour. Only if you specifically use a string to index a table you can embed variables using the prefix. So the correct usage would be `print("$tbl['$index']")`.  
 If you want to use a variable as index you can simply use `print("$tbl[index]")`.
 
-If you want to concatenate a variable without a space inbetween them and the rest of the string you can do that using curly brackets (`{}`).  
+If you want to concatenate a variable without a space inbetween them and the rest of the string you can capsule in the variable name using curly brackets (`{}`) per default.  
 Example:
 ```lua
 local var = 3
@@ -53,3 +53,4 @@ Output:
 ```
 Var is: 3rd
 ```
+The chars used to capsule in the variable name can be changed using the [pleal configuration](https://github.com/MisterNoNameLP/pleal/wiki/Configuration)
