@@ -21,5 +21,5 @@ Here is a list of all avaiable setting pleal offers.
 
 | setting | type (default) | description |
 | - | - | - |
-| replacementPrefix ($) | char | This setting defines the prefix used for [variable embedding](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) |
+| replacementPrefix | char ($) | This setting defines the prefix used for [variable embedding](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) |
 | removeConfLine | bool (false) | If this is set to true the conf line is remove from the converted script. This usualy is not necessary since lua ignores the first line of code if it start with an `#`. |
