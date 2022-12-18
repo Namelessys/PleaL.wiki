@@ -23,5 +23,5 @@ Here is a list of all avaiable setting pleal offers.
 | - | - | - |
 | removeConfLine | bool `false` | If this is set to true the conf line is remove from the converted script. This usualy is not necessary because, in normal circumstances, lua ignores the first line of code if it starts with an `#`. |
 | replacementPrefix | char `$` | This setting defines the prefix used for [variable embedding](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) |
-| varNameLimitOpener | char `{` | This char is used to start capsuleing in an variale name when [embedding a variable](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) into a string. |
-| varNameLimitFinisher | char `}` | This char is used to end capsuleing in an variale name when [embedding a variable](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) into a string. |
+| varNameCapsuleOpener | char `{` | This char is used to start capsuleing in an variale name when [embedding a variable](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) into a string. |
+| varNameCapsuleFinisher | char `}` | This char is used to end capsuleing in an variale name when [embedding a variable](https://github.com/MisterNoNameLP/pleal/wiki/Syntax#variable-embedding) into a string. |
