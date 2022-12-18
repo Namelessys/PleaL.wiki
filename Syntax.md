@@ -15,7 +15,7 @@ Output:
 Var is: 3
 ```
 
-You can even use variable embedding inside a string you use as table index.  
+You can even use nested variable embedding. For example embedding a variable in an string index inside an string.
 Example:
 ```lua
 local index = 1
