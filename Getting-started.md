@@ -1,5 +1,5 @@
 # Installing
-At first you have to install lua5.1+ on your machine. How you do that depends on your operating system and is not further explained here. yet
+At first you have to install lua5.1+ on your machine. How you do that depends on your operating system and is not further explained here yet.
 
 To install pleal you just have to get the [pleal.lua](https://github.com/MisterNoNameLP/pleal/blob/main/src/pleal.lua) file.
 
