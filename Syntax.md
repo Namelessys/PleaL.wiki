@@ -27,4 +27,15 @@ Output:
 Var is: some string
 ```
 
-Keep in mind that the index of a table does not count as string per default, even tough it is inside a string. Meaning that `print("$tbl[$index]")` for example would produce misbehaviour. Only if you specifically use an string as table index you can use embedded variables. So the correct usage would be `print("$tbl['$index']")`
+Keep in mind that the index of a table does not count as string per default, even tough it is inside a string. Meaning that `print("$tbl[$index]")` for example would produce misbehaviour. Only if you specifically use a string to index a table you can use embedded variables. So the correct usage would be `print("$tbl['$index']")`
+
+If you want to concatenate a variable without a space inbetween them and the rest of the string you can do that using curly brackets (`{}`). (NOT IMPLEMENTED YET)
+Example:
+```lua
+local var = 3
+print("Var is: ${var}rd")
+```
+Output:
+```
+Var is: 3rd
+```
